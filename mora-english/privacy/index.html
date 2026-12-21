@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy – Mora: English for Kids – Murlidhar Creation</title>
+<meta name="description" content="How Mora: English for Kids handles information. Designed for children: no accounts, progress and recordings stay on the device, ads are child-directed and non-personalised, and Mora Plus is bought through Google Play.">
+<link rel="canonical" href="https://murlidharcreation.net/mora-english/privacy/">
+<style>
+  :root {
+    --ink: #202124;
+    --sub: #5f6368;
+    --line: #dadce0;
+    --soft: #f8f9fa;
+    --link: #1a73e8;
+    --focus: #174ea6;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+  body { margin: 0; background: #ffffff; color: var(--ink); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; -webkit-text-size-adjust: 100%; }
+  a { color: var(--link); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  a:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; border-radius: 2px; }
+
+  .bar { position: sticky; top: 0; z-index: 2; background: #ffffff; border-bottom: 1px solid var(--line); }
+  .bar-in { max-width: 1160px; margin: 0 auto; padding: 0 24px; height: 60px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+  .brand { color: var(--ink); font-size: 18px; font-weight: 500; letter-spacing: -.01em; white-space: nowrap; }
+  .brand span { color: var(--sub); font-weight: 400; }
+  .bar nav { display: flex; gap: 20px; font-size: 14px; }
+  .bar nav a { color: var(--sub); }
+  .bar nav a[aria-current] { color: var(--ink); font-weight: 500; }
+
+  .hero { border-bottom: 1px solid var(--line); background: var(--soft); }
+  .hero-in { max-width: 1160px; margin: 0 auto; padding: 48px 24px 40px; }
+  .kicker { margin: 0 0 8px; color: var(--sub); font-size: 14px; letter-spacing: .02em; }
+  h1 { margin: 0; font-size: 40px; line-height: 1.15; font-weight: 400; letter-spacing: -.02em; }
+  .dates { margin: 14px 0 0; color: var(--sub); font-size: 14px; }
+
+  .wrap { max-width: 1160px; margin: 0 auto; padding: 0 24px; display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 56px; }
+  .toc { position: sticky; top: 84px; align-self: start; max-height: calc(100vh - 100px); overflow: auto; padding: 32px 0; font-size: 14px; }
+  .toc summary { margin: 0 0 10px; font-weight: 500; cursor: pointer; list-style: none; }
+  .toc summary::-webkit-details-marker { display: none; }
+  .toc summary::after { content: ""; display: inline-block; width: 6px; height: 6px; margin: 0 0 3px 10px; border-right: 1.5px solid var(--sub); border-bottom: 1.5px solid var(--sub); transform: rotate(45deg); }
+  .toc details[open] summary::after { transform: rotate(-135deg); margin-bottom: -1px; }
+  .toc ol { list-style: none; margin: 0; padding: 0; border-left: 1px solid var(--line); }
+  .toc li a { display: block; padding: 6px 0 6px 16px; margin-left: -1px; border-left: 2px solid transparent; color: var(--sub); line-height: 1.4; }
+  .toc li a:hover { color: var(--ink); text-decoration: none; border-left-color: var(--line); }
+
+  article { padding: 32px 0 80px; max-width: 760px; }
+  .lead { font-size: 18px; line-height: 1.6; margin: 0 0 8px; }
+  h2 { margin: 52px 0 12px; font-size: 26px; line-height: 1.25; font-weight: 400; letter-spacing: -.01em; }
+  h3 { margin: 28px 0 8px; font-size: 18px; font-weight: 500; }
+  p, li { margin: 0 0 12px; }
+  ul { margin: 0 0 16px; padding-left: 22px; }
+  li::marker { color: var(--sub); }
+  strong { font-weight: 600; }
+  .note { color: var(--sub); font-size: 14px; }
+  code { font-size: 13px; background: var(--soft); padding: 1px 5px; border-radius: 4px; }
+
+  .points { margin: 24px 0 8px; padding: 0; list-style: none; border-top: 1px solid var(--line); }
+  .points li { margin: 0; padding: 14px 0; border-bottom: 1px solid var(--line); display: grid; grid-template-columns: 210px 1fr; gap: 20px; }
+  .points b { font-weight: 500; }
+
+  .table { width: 100%; overflow-x: auto; margin: 12px 0 20px; border: 1px solid var(--line); border-radius: 8px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14px; line-height: 1.5; }
+  th, td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--line); }
+  th { background: var(--soft); font-weight: 500; white-space: nowrap; }
+  tr:last-child td { border-bottom: 0; }
+  td:first-child { font-weight: 500; min-width: 150px; }
+
+  footer { border-top: 1px solid var(--line); background: var(--soft); }
+  .foot-in { max-width: 1160px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; color: var(--sub); font-size: 14px; }
+  .foot-in nav { display: flex; gap: 20px; flex-wrap: wrap; }
+  .foot-in a { color: var(--sub); }
+
+  @media (max-width: 900px) {
+    .wrap { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    .toc { position: static; max-height: none; padding: 24px 0 16px; border-bottom: 1px solid var(--line); }
+    article { padding-top: 8px; }
+    h1 { font-size: 32px; }
+    .hero-in { padding: 36px 24px 28px; }
+  }
+  @media (max-width: 600px) {
+    .bar-in, .hero-in, .wrap, .foot-in { padding-left: 16px; padding-right: 16px; }
+    .bar nav { display: none; }
+    h1 { font-size: 28px; }
+    h2 { font-size: 22px; margin-top: 40px; }
+    .points li { grid-template-columns: 1fr; gap: 2px; }
+  }
+  @media print {
+    .bar, .toc, footer nav { display: none; }
+    .wrap { display: block; }
+    a { color: var(--ink); }
+  }
+</style>
+</head>
+<body>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="brand" href="https://murlidharcreation.net/">Murlidhar Creation <span>| Privacy</span></a>
+    <nav aria-label="Site">
+      <a href="https://murlidharcreation.net/">Home</a>
+      <a href="https://murlidharcreation.net/mora-english/privacy/" aria-current="page">Mora: English for Kids Privacy Policy</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-in">
+    <p class="kicker">Mora: English for Kids</p>
+    <h1>Privacy Policy</h1>
+    <p class="dates">Effective December 21, 2026 &nbsp;·&nbsp; Last updated December 21, 2026</p>
+  </div>
+</section>
+
+<div class="wrap">
+  <aside class="toc" aria-label="On this page">
+    <details id="toc" open>
+    <summary>On this page</summary>
+    <ol>
+      <li><a href="#overview">Overview</a></li>
+      <li><a href="#collect">Information we collect</a></li>
+      <li><a href="#microphone">Microphone and recordings</a></li>
+      <li><a href="#use">How information is used</a></li>
+      <li><a href="#features">Grown-up features that send something out</a></li>
+      <li><a href="#purchases">Mora Plus and purchases</a></li>
+      <li><a href="#ads">Advertising</a></li>
+      <li><a href="#notifications">Notifications</a></li>
+      <li><a href="#share">How information is shared</a></li>
+      <li><a href="#permissions">Device permissions</a></li>
+      <li><a href="#safety">Children’s safety</a></li>
+      <li><a href="#retention">Retention and deletion</a></li>
+      <li><a href="#security">Security</a></li>
+      <li><a href="#transfers">International transfers</a></li>
+      <li><a href="#rights">Parents’ rights</a></li>
+      <li><a href="#changes">Changes to this policy</a></li>
+      <li><a href="#contact">Contact us</a></li>
+    </ol>
+    </details>
+  </aside>
+
+  <article>
+    <section id="overview">
+      <p class="lead">This Privacy Policy explains how information is handled in <strong>Mora: English for Kids</strong> (the “App”), an English-learning app for young children published by Murlidhar Creation (“Murlidhar Creation”, “we”, “us” or “our”). It is written for parents and guardians.</p>
+      <p>The App is designed for children from about 3 years old, often learning with a parent or carer. Because many of our users are young children, we treat every user as a child and have designed the App to collect as little information as possible.</p>
+
+      <h2>Overview</h2>
+      <ul class="points">
+        <li><b>No account</b><span>There is no sign-up or sign-in. We never ask for an email address, phone number or any other contact details.</span></li>
+        <li><b>Everything stays on the device</b><span>Your child’s profile, learning progress and any voice recordings are stored only on your device. We do not receive, upload or have access to them.</span></li>
+        <li><b>Child-safe ads</b><span>The free version can show ads from Google AdMob that are marked as directed to children, non-personalised, and limited to content rated G. The App does not use the advertising ID. Mora Plus removes ads.</span></li>
+        <li><b>Grown-ups only areas</b><span>Settings, the Parents page, family voice recording, purchases and external links are behind a grown-ups check.</span></li>
+        <li><b>No sale of data</b><span>We do not sell or share personal information, and we use no analytics or tracking tools of our own.</span></li>
+        <li><b>Optional purchase, no chat</b><span>Mora Plus is an optional purchase made by a grown-up through Google Play. The App has no chat and no social features.</span></li>
+      </ul>
+    </section>
+
+    <section id="collect">
+      <h2>1. Information we collect</h2>
+
+      <h3>1.1 Information stored on your device</h3>
+      <p>To work as intended, the App saves the following information in its own storage on your device. This information is not transmitted to us, and we cannot access it.</p>
+      <div class="table"><table>
+        <thead><tr><th>Category</th><th>What it includes</th><th>Why it is stored</th></tr></thead>
+        <tbody>
+          <tr><td>Child profiles</td><td>The name or nickname and the picture you choose for each child. A first name or nickname is enough; a full name is not needed.</td><td>To keep each child’s progress separate on a shared device.</td></tr>
+          <tr><td>Learning progress</td><td>Lessons completed, stars, stickers, quiz answers, game scores, rewards earned, and minutes played each day.</td><td>To continue where your child left off and to show progress to you on the Parents page.</td></tr>
+          <tr><td>Voice recordings</td><td>Speaking-practice recordings and family voice recordings. See <a href="#microphone">section 2</a>.</td><td>To play your child’s or a family member’s voice back in the App.</td></tr>
+          <tr><td>Settings</td><td>The time of the optional daily reminder, the home language a parent chose and other preferences.</td><td>To remember your choices.</td></tr>
+          <tr><td>Language file</td><td>The translation file of the home language a parent chose, downloaded once (see <a href="#share">section 8</a>).</td><td>To show what each English word means in the parent’s language without needing the internet again.</td></tr>
+          <tr><td>Purchase status</td><td>Whether Mora Plus is active on this device (see <a href="#purchases">section 5</a>).</td><td>To unlock the paid content and remove ads.</td></tr>
+        </tbody>
+      </table></div>
+
+      <h3>1.2 Information handled by our purchase provider</h3>
+      <p>If a grown-up buys Mora Plus, the purchase is made through Google Play and checked with RevenueCat. See <a href="#purchases">section 5</a>.</p>
+
+      <h3>1.3 Information collected by our advertising provider</h3>
+      <p>The free version includes the Google Mobile Ads SDK (Google AdMob), provided by Google LLC, which is a Google Play Families self-certified ads SDK. Every ad request is configured for children, as described in <a href="#ads">section 6</a>. To serve ads, the SDK automatically sends limited technical information to Google. We do not receive this information in a form that identifies you or your child.</p>
+      <div class="table"><table>
+        <thead><tr><th>Data type</th><th>Examples</th><th>Purpose</th></tr></thead>
+        <tbody>
+          <tr><td>Approximate location</td><td>General location derived from the IP address.</td><td>Serving ads appropriate to the region; fraud prevention; legal compliance.</td></tr>
+          <tr><td>Device or other identifiers</td><td>App set ID. <strong>The advertising ID is not accessed</strong>: the App does not request the permission to read it.</td><td>Fraud prevention and limiting how often an ad is shown.</td></tr>
+          <tr><td>App interactions</td><td>Ad impressions, ad taps and video views.</td><td>Measuring ad delivery.</td></tr>
+          <tr><td>Diagnostics</td><td>Crash logs and performance data relating to the ads SDK.</td><td>Keeping ad delivery reliable.</td></tr>
+          <tr><td>Device information</td><td>Device model, operating system and version, language, app version.</td><td>Displaying ads correctly.</td></tr>
+        </tbody>
+      </table></div>
+      <p>Google processes this information under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and its rules for child-directed requests. See also <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a>.</p>
+
+      <h3>1.4 Spoken words</h3>
+      <p>The words, sentences and stories in the App are read aloud by US English voices that we generated with a neural text-to-speech service before release and bundled inside the App. Nothing is sent to that service while your child uses the App. Where a clip is missing, the App falls back to your device’s built-in text-to-speech engine. Only lesson content is spoken this way; names and other personal information are never passed to it.</p>
+
+      <h3>1.5 Information we do not collect</h3>
+      <p>The App does not access the camera, photos, contacts, calendar or location, and it does not use the advertising ID. It contains no chat, no social features and no way for a child to communicate with anyone. Lessons, stories and games work offline; an internet connection is used only to show ads, to check or make a Mora Plus purchase, so that Google Play can tell you when an update is available, and so that a parent can download the home language they choose (see <a href="#share">section 8</a>).</p>
+    </section>
+
+    <section id="microphone">
+      <h2>2. Microphone and voice recordings</h2>
+      <p>The App asks for microphone permission for two features. The microphone is on only while the record button is being held down, the screen shows that recording is in progress, and recording stops if the App goes into the background.</p>
+      <ul>
+        <li><strong>Speaking practice.</strong> Your child can say a word or read a line aloud and hear their own voice played back. This recording is kept only temporarily on the device and is replaced by the next one.</li>
+        <li><strong>Grandparents’ Voice.</strong> Behind the grown-ups check, a family member can record letters, words and cheers, which the App then plays in lessons instead of its own voice. These recordings are saved on the device until you delete them in the App or uninstall it.</li>
+      </ul>
+      <p>Recordings are <strong>never uploaded</strong> or sent to us or anyone else. If you do not allow microphone access, every other part of the App still works.</p>
+    </section>
+
+    <section id="use">
+      <h2>3. How information is used</h2>
+      <p>Information stored on your device is used only by the App on your device, to provide lessons, remember progress, show the Parents page and play recorded voices.</p>
+      <p>Information collected by Google through the Google Mobile Ads SDK is used only to serve and measure non-personalised ads, limit how often an ad is shown, and detect and prevent fraud. It is not used for interest-based advertising, profiling or remarketing.</p>
+      <p>Where the EU General Data Protection Regulation (GDPR) or similar laws apply, the information on your device is processed to provide the service you asked for, and the limited advertising processing relies on our <strong>legitimate interest</strong> in funding a free version with contextual, non-personalised ads, with the protections for children described in this policy.</p>
+    </section>
+
+    <section id="features">
+      <h2>4. Grown-up features that send something out</h2>
+      <p>The App has no server of ours, and none of the following uploads anything to us. Each one happens only when a grown-up chooses it, behind the grown-ups check.</p>
+      <ul>
+        <li><strong>Backup code.</strong> A grown-up can make a backup code: one piece of text with the children’s names, avatars, progress and the family settings, so progress can be moved to a new phone. The App shows it on the phone and the grown-up chooses where to put it (for example a note, or a message to themselves). We do not receive or store it. Recordings and the Mora Plus purchase are not included. Anyone who has the code can restore the progress, so keep it private.</li>
+        <li><strong>Certificates and practice sheets.</strong> A grown-up can print a certificate or a practice sheet, or save it as a PDF. It contains the child’s first name as entered in the App and what they have learned. It is made on the phone and goes only to the printer or file the grown-up picks.</li>
+        <li><strong>Notes to a family member.</strong> A grown-up can share a short text note (for example the child’s week, or an invitation to record Grandparents’ Voice) using the phone’s share sheet. It may include the child’s first name. It is sent only if the grown-up chooses an app and a person; we do not send it.</li>
+        <li><strong>Play together.</strong> Two children can take turns on one phone. Nothing from a turn is saved in either child’s progress, and nothing is shared.</li>
+      </ul>
+    </section>
+
+    <section id="purchases">
+      <h2>5. Mora Plus and purchases</h2>
+      <p>Mora Plus is an optional purchase (a subscription or a one-time purchase) that unlocks more of the App and removes ads. Purchases are made by a grown-up behind the grown-ups check.</p>
+      <ul>
+        <li><strong>Google Play handles the payment.</strong> We never see or store your card or payment details, name or email. Google Play processes them under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a> and Google Play’s terms, and Google Play provides the refund and cancellation controls.</li>
+        <li><strong>RevenueCat checks the purchase.</strong> To tell the App that a purchase is valid, the App uses RevenueCat, a purchase-management service provided by RevenueCat, Inc. When the App starts, buys or restores, it sends RevenueCat a random anonymous identifier generated for the installation, the purchase receipt (token) that Google Play issued, the App version and the technical details any web request involves, such as the IP address. The App does not send RevenueCat your child’s name, progress, recordings or any contact details, and it does not use the advertising ID for this. RevenueCat handles this information under the <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a>.</li>
+        <li><strong>Restoring.</strong> Because there are no accounts, Mora Plus is tied to the Google account that bought it. A grown-up can restore the purchase on another device with the same Google account from the Mora Plus screen. A support code (the anonymous identifier) can be shown there to help us find a purchase when you contact us.</li>
+        <li><strong>Pending payments.</strong> If Google Play marks a payment as pending, the App keeps checking until the payment completes or is cancelled.</li>
+      </ul>
+      <p>We use this information only to unlock what you bought, to remove ads, to restore purchases and to help you if something goes wrong. We do not use it for marketing or profiling.</p>
+    </section>
+
+    <section id="ads">
+      <h2>6. Advertising</h2>
+      <h3>6.1 How ads are configured</h3>
+      <p>Every ad request from the App is:</p>
+      <ul>
+        <li>tagged as <strong>directed to children</strong> (<code>tagForChildDirectedTreatment</code>), so Google treats it under its policies for children, including the U.S. Children’s Online Privacy Protection Act (COPPA);</li>
+        <li>tagged as from a user <strong>under the age of consent</strong> (<code>tagForUnderAgeOfConsent</code>), for users in the EEA, the UK and Switzerland;</li>
+        <li><strong>non-personalised only</strong>: no interest-based ads, no remarketing and no profiling;</li>
+        <li>limited to ads rated <strong>G</strong> (suitable for all audiences) under Google’s maximum ad content rating.</li>
+      </ul>
+      <h3>6.2 Where ads appear</h3>
+      <ul>
+        <li><strong>Rewarded videos</strong>, which play only when your child or a grown-up chooses them, to earn extra stars or rewards, with a daily limit. Watching them is always optional and they never unlock learning.</li>
+        <li><strong>A banner ad</strong> on the Parents page only, which is behind the grown-ups check.</li>
+      </ul>
+      <p>The App shows no full-screen ads between lessons, and ads never appear inside lessons, stories or games. With Mora Plus, no ads are shown.</p>
+    </section>
+
+    <section id="notifications">
+      <h2>7. Notifications</h2>
+      <p>A parent can turn on one daily reminder from the Parents page. It is scheduled on the device itself, at the time you choose; we do not run a notification server and receive no information about it. You can turn it off at any time in the App or in your device settings.</p>
+    </section>
+
+    <section id="share">
+      <h2>8. How information is shared</h2>
+      <p>We do not sell, rent, trade or share personal information about you or your child.</p>
+      <p>The third parties that receive information through the App are <strong>Google LLC</strong>, as our advertising provider and as the operator of Google Play (sections 1.3 and 5), <strong>RevenueCat, Inc.</strong>, as our purchase-management provider (section 5), and <strong>GitHub, Inc.</strong>, which hosts the language files, as described below.</p>
+      <p><strong>App updates.</strong> When a newer version of the App is available on Google Play, the App may ask Google Play whether an update is available, and Google Play then shows its own update dialog. That check is made by Google Play on your device: the App sends Google Play no information about you or your child, and we receive none. Updates themselves are handled by Google Play under Google’s own terms.</p>
+      <p><strong>Language downloads.</strong> A parent can choose a home language in Settings, behind the grown-ups check; the App then shows what each English word means in that language, as text. The first time a language is chosen, the App downloads that language’s translation file, a plain data file of about 200 KB, from a static web page hosted by GitHub (GitHub Pages, <code>abhaysardhara.github.io</code>). Once a language has been chosen, the App may also check the same host in the background, after the App is updated and then at most about once a week, to fetch a corrected translation, or to fetch the file again if it is no longer on the device. Each request asks only for the file of the chosen language. The App sends no information about you or your child with it, and we receive none: we run no server for this and do not receive the IP address or any other detail of these requests. As with any web request, GitHub receives the technical details the request involves, such as the device’s IP address, and handles them under <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s Privacy Statement</a>. The file is stored on the device, is read only as text and is never run as code. The App works without it: lessons, stories and games work offline, and without a language file the App simply shows English only.</p>
+    </section>
+
+    <section id="permissions">
+      <h2>9. Device permissions</h2>
+      <p>The App requests only the permissions it needs.</p>
+      <div class="table"><table>
+        <thead><tr><th>Permission</th><th>Why it is used</th></tr></thead>
+        <tbody>
+          <tr><td>Microphone</td><td>Speaking practice and family voice recording, only while the record button is held. Optional.</td></tr>
+          <tr><td>Notifications</td><td>The optional daily reminder, if a parent turns it on.</td></tr>
+          <tr><td>Audio settings</td><td>To play recorded and spoken audio clearly through the speaker.</td></tr>
+          <tr><td>Internet and network state</td><td>To request and display ads, to check and make Mora Plus purchases, and to download the home language a parent chooses.</td></tr>
+          <tr><td>Vibration</td><td>Gentle haptic feedback during activities.</td></tr>
+          <tr><td>Keep awake (wake lock)</td><td>Used by the Google Mobile Ads SDK to play video ads without interruption.</td></tr>
+          <tr><td>Billing</td><td>Used by Google Play Billing so that a grown-up can buy Mora Plus.</td></tr>
+        </tbody>
+      </table></div>
+      <p>The App does not request access to the advertising ID, location, camera, contacts or files.</p>
+    </section>
+
+    <section id="safety">
+      <h2>10. Children’s safety</h2>
+      <ul>
+        <li>The Parents page, family voice recording, settings, purchases and all external links (such as this policy and our support email) are behind a grown-ups check, so children cannot change settings, buy anything, record over the App’s voice or leave the App.</li>
+        <li>The App contains no chat, no social features and no user-generated content shared with others.</li>
+        <li>We do not knowingly collect personal information from children. The information described in this policy is kept on the device or, for ads, limited to what Google collects under its child-directed settings; for purchases, limited to what Google Play and RevenueCat receive as described in section 5; and for language downloads, the technical details of a web request that GitHub receives.</li>
+      </ul>
+    </section>
+
+    <section id="retention">
+      <h2>11. Retention and deletion</h2>
+      <p>Information stored by the App remains on your device until you delete it. You can delete it at any time:</p>
+      <ul>
+        <li>delete a child’s profile and progress on the Parents page;</li>
+        <li>delete individual family voice recordings on the family voice page;</li>
+        <li>clear the App’s data in <strong>Settings → Apps → Mora: English for Kids → Storage → Clear storage</strong>; or</li>
+        <li>uninstall the App, which removes everything it stored on the device.</li>
+      </ul>
+      <p>We do not keep copies of this information, so there is nothing for us to delete on our side. Information collected by Google is retained according to <a href="https://policies.google.com/technologies/retention">Google’s retention policies</a>. Purchase records held by Google Play and RevenueCat are kept under their own policies; to ask RevenueCat to delete the record tied to your anonymous identifier, contact us with the support code from the Mora Plus screen and we will pass the request on.</p>
+    </section>
+
+    <section id="security">
+      <h2>12. Security</h2>
+      <p>Because the App does not send your child’s information to us, it is not exposed on any server of ours. Information on the device is protected by Android’s app sandboxing and your device’s screen lock. Requests made by the Google Mobile Ads SDK, Google Play Billing and RevenueCat are encrypted in transit. Language files are downloaded over HTTPS and checked before they are used; a language file contains only text and is never run as code. No method of storage or transmission is completely secure, but we design the App to keep the information it handles to a minimum.</p>
+    </section>
+
+    <section id="transfers">
+      <h2>13. International transfers</h2>
+      <p>Google may process advertising and purchase information in countries other than the one you live in, including the United States. Google states that it relies on appropriate safeguards for such transfers, such as the European Commission’s Standard Contractual Clauses; see the <a href="https://policies.google.com/privacy/frameworks">Google privacy frameworks</a> documentation.</p>
+      <p>RevenueCat, Inc. and GitHub, Inc. are based in the United States and may process requests there and in other countries; see the <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a> and <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub’s Privacy Statement</a>.</p>
+    </section>
+
+    <section id="rights">
+      <h2>14. Parents’ rights</h2>
+      <p>Parents and guardians have rights over their children’s information. Because we do not collect or store information that identifies you or your child, you can exercise most of these rights directly in the App, as described in <a href="#retention">section 11</a>.</p>
+      <h3>14.1 United States (COPPA)</h3>
+      <p>We do not collect personal information from children as defined by the Children’s Online Privacy Protection Act. Ad requests are tagged as child-directed so that Google applies its COPPA protections. If we ever wanted to collect personal information from children, we would first give notice to parents and obtain verifiable parental consent. Parents may contact us at any time with questions or requests about their child’s information.</p>
+      <h3>14.2 European Economic Area, United Kingdom and Switzerland</h3>
+      <p>Under the GDPR and similar laws, you may have rights to access, correct, delete or restrict processing of personal data, to object to processing, and to data portability. You also have the right to lodge a complaint with your local data protection authority. Ad requests are tagged as from users under the age of consent, so no consent form is shown and ads are non-personalised.</p>
+      <h3>14.3 India</h3>
+      <p>Under the Digital Personal Data Protection Act, 2023, the processing of children’s personal data requires verifiable parental consent, and tracking, behavioural monitoring and targeted advertising directed at children are not permitted. The App does not collect children’s personal data on our side, and ads are non-personalised and child-directed.</p>
+      <h3>14.4 Making a request</h3>
+      <p>To ask a question or make a request, contact us using the details in <a href="#contact">section 16</a>. We will respond within a reasonable time and in any case within the period required by applicable law.</p>
+    </section>
+
+    <section id="changes">
+      <h2>15. Changes to this policy</h2>
+      <p>We may update this Privacy Policy from time to time, for example when we change the App or when laws change. When we do, we will update the “Last updated” date at the top of this page and publish the updated policy before the change takes effect in the App. If we ever wanted to collect personal information from children, we would ask for a parent’s consent first.</p>
+    </section>
+
+    <section id="contact">
+      <h2>16. Contact us</h2>
+      <p>If you have any questions about this Privacy Policy or your child’s privacy, please contact:</p>
+      <p><strong>Murlidhar Creation</strong><br>
+      Email: <a href="mailto:support@murlidharcreation.net">support@murlidharcreation.net</a><br>
+      Website: <a href="https://murlidharcreation.net/">murlidharcreation.net</a></p>
+      <p class="note">This policy applies to Mora: English for Kids (package <code>com.mora.english</code>) for Android.</p>
+    </section>
+  </article>
+</div>
+
+<footer>
+  <div class="foot-in">
+    <span>© 2026 Murlidhar Creation</span>
+    <nav aria-label="Footer">
+      <a href="https://murlidharcreation.net/">Home</a>
+      <a href="#overview">Privacy Policy</a>
+      <a href="mailto:support@murlidharcreation.net">Contact</a>
+    </nav>
+  </div>
+</footer>
+<script>
+  // The contents list starts open on wide screens and folded on phones, where it would fill the first screen.
+  if (window.matchMedia('(max-width: 900px)').matches) document.getElementById('toc').open = false;
+</script>
+
+</body>
+</html>
